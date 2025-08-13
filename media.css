@@ -1,0 +1,146 @@
+@media (max-width: 768px) {
+    .container-nav {
+        padding: 1rem;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: block;
+    }
+
+    .nav-links.active {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg-primary);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-links.active ul {
+        /* justify-content: flex-start; */
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    #Home {
+        padding-top: 8rem;
+    }
+
+    .img-Home {
+        flex-direction: column;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .container-Bottle {
+        flex-direction: column;
+    }
+
+    .side-Bottle {
+        padding: 2rem 1rem;
+    }
+
+    .middle-img {
+        display: none;
+    }
+
+    .prod-main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .product-flex {
+        grid-template-columns: 1fr;
+    }
+
+    .container-About {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .left-About {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .box-contact {
+        flex-direction: column;
+        padding: 2rem;
+        margin: 2rem 1rem;
+    }
+
+    .first-footer,
+    .second-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links ul {
+        justify-content: center;
+    }
+}
+
+@media (min-width: 480px) and (max-width:1000px) {
+    .hero-text {
+        top: 310px;
+    }
+
+    .hero-text h1{
+        font-size: 50px;
+    }
+
+    .middle-img{
+        /* top: 53.7%; */
+        transform: translate(-50% , 0.7%);
+    }
+    .group-inps{
+        width: 100% ;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .circle-border {
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero-text {
+
+        top: 270px;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .item {
+        font-size: 1.2rem;
+    }
+
+    .card-text {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+    }
+
+    .box-contact {
+        padding: 1.5rem;
+    }
+        .group-inps{
+        width: 100% ;
+    }
+}
+
